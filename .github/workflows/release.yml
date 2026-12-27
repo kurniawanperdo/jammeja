@@ -1,0 +1,23 @@
+# A version tag (v1.0.0) publishes release/JamMeja.apk as a GitHub Release.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the APK is the one the site and the app expect
+        run: |
+          test "v$(jq -r .versionName docs/latest.json)" = "$GITHUB_REF_NAME"
+          test "$(jq -r .sha256 docs/latest.json)" = "$(sha256sum release/JamMeja.apk | cut -d' ' -f1)"
+          test "$(jq -r .size docs/latest.json)" = "$(stat -c %s release/JamMeja.apk)"
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          jq -r '"\(.notes.id)\n\n---\n\n\(.notes.en)\n\nSHA-256: `\(.sha256)`"' docs/latest.json > notes.md
+          gh release create "$GITHUB_REF_NAME" release/JamMeja.apk --title "JamMeja $(jq -r .versionName docs/latest.json)" --notes-file notes.md
