@@ -1,13 +1,13 @@
 {
   "user": "kurniawanperdo",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "mb": "2.7",
-  "sha256": "14883e836383292eec93b2cf5bb5209c65bc056bc7417a96417ecaf8f074a81c",
+  "sha256": "0b8bf5ddc6d8ae8e41477f3633cf698925169c6cdc5bbce3bb78d2f491da1e22",
   "searchConsole": "",
-  "versionCode": 2,
-  "size": 2741943,
+  "versionCode": 3,
+  "size": 2743883,
   "notes": {
-    "id": "Empat tema baru, waktu sholat yang bisa dimatikan, dan kecerahan yang selalu bisa diatur dari JamMeja.",
-    "en": "Four new themes, optional prayer times, and brightness you can always set in JamMeja."
+    "id": "Tombol Perbarui sekarang di Pengaturan: periksa, unduh, dan pasang versi baru kapan saja.",
+    "en": "New Update now button in Settings: check for, download and install a new version at any time."
   }
 }
