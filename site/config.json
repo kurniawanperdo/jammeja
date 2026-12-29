@@ -1,13 +1,13 @@
 {
   "user": "kurniawanperdo",
-  "version": "1.0.0",
-  "mb": "2.6",
-  "sha256": "8eb75975adea74a585a44830b0a5116a4519ae73af79aed54eb55069bc46c522",
+  "version": "1.1.0",
+  "mb": "2.7",
+  "sha256": "14883e836383292eec93b2cf5bb5209c65bc056bc7417a96417ecaf8f074a81c",
   "searchConsole": "",
-  "versionCode": 1,
-  "size": 2644523,
+  "versionCode": 2,
+  "size": 2741943,
   "notes": {
-    "id": "Rilis pertama.",
-    "en": "First release."
+    "id": "Empat tema baru, waktu sholat yang bisa dimatikan, dan kecerahan yang selalu bisa diatur dari JamMeja.",
+    "en": "Four new themes, optional prayer times, and brightness you can always set in JamMeja."
   }
 }

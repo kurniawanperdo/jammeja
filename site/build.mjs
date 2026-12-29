@@ -50,9 +50,11 @@ for (const t of [id, en]) {
 </div>
 <main id="isi">
 <section class="part duo flip"><div><h2>${t.deskH}</h2><p class="lead">${t.deskP}</p></div>${shot(up, t, "jam", t.deskAlt)}</section>
+<section class="part"><h2>${t.themesH}</h2><p class="lead">${t.themesP}</p><ul class="themes">${t.themes.map(([n, a, b]) => `<li>${shot(up, t, n, a)}<h3>${a}</h3><p>${b}</p></li>`).join("")}</ul></section>
 <section class="part duo"><div><h2>${t.nightH}</h2><p class="lead">${t.nightP}</p></div>${shot(up, t, "malam", t.nightAlt)}</section>
 <section class="part white duo flip"><div><h2>${t.alarmH}</h2><p class="lead">${t.alarmP}</p></div>${shot(up, t, "alarm", t.alarmAlt)}</section>
 <section class="part duo"><div><h2>${t.timerH}</h2><p class="lead">${t.timerP}</p></div>${shot(up, t, "timer", t.timerAlt)}</section>
+<section class="part duo flip"><div><h2>${t.prayerH}</h2><p class="lead">${t.prayerP}</p></div>${shot(up, t, "sholat", t.prayerAlt)}</section>
 <section class="part"><h2>${t.factsH}</h2><dl class="facts">${t.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl></section>
 <section class="part" id="pasang"><h2>${t.instH}</h2><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join("")}</ol><a class="btn" href="${apk}">${t.btn}</a></section>
 <section class="part ask" id="tanya"><h2>${t.faqH}</h2><div class="faq">${t.faq.map(([a, b]) => `<details><summary>${a}</summary><p>${F(b)}</p></details>`).join("")}</div></section>

@@ -46,6 +46,10 @@ h2{font-size:clamp(32px,3.5vw,52px);line-height:1.06;font-weight:600;letter-spac
 .white{background:var(--ink);color:var(--ground);color-scheme:light}
 .white .lead{color:#4b4f54}.white .shot{border-color:#c9ccd0}
 
+.themes{list-style:none;padding:0;margin-top:clamp(36px,4vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(36px,4vw,64px) clamp(28px,4vw,64px)}
+.themes h3{font-size:27px;line-height:1.2;font-weight:600;margin-top:20px}
+.themes p{color:var(--mute);margin-top:6px}
+
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:44px clamp(32px,5vw,88px);margin-top:clamp(36px,4vw,64px)}
 .facts dt{font-weight:600;font-size:27px;line-height:1.2}
 .facts dd{color:var(--mute);margin-top:8px}
